@@ -1,0 +1,465 @@
+[
+  {
+    "name": "Firebase Analytics",
+    "packages": [
+      "com.google.firebase:firebase-analytics",
+      "firebase_analytics",
+      "@react-native-firebase/analytics"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "App interactions",
+      "Approximate location"
+    ],
+    "verify": "Inspect analytics collection settings, advertising ID and logged events."
+  },
+  {
+    "name": "Firebase Crashlytics",
+    "packages": [
+      "com.google.firebase:firebase-crashlytics",
+      "firebase_crashlytics",
+      "@react-native-firebase/crashlytics"
+    ],
+    "dataTypes": [
+      "Crash logs",
+      "Device or other IDs",
+      "Diagnostics"
+    ],
+    "verify": "Check crash upload, installation identifiers, custom keys and user tags."
+  },
+  {
+    "name": "Firebase Auth",
+    "packages": [
+      "com.google.firebase:firebase-auth",
+      "firebase_auth",
+      "@react-native-firebase/auth"
+    ],
+    "dataTypes": [
+      "User IDs",
+      "Email address",
+      "Phone number"
+    ],
+    "verify": "Identify enabled providers and submitted credentials."
+  },
+  {
+    "name": "Firebase Cloud Messaging",
+    "packages": [
+      "com.google.firebase:firebase-messaging",
+      "firebase_messaging",
+      "@react-native-firebase/messaging"
+    ],
+    "dataTypes": [
+      "Device or other IDs"
+    ],
+    "verify": "Trace registration tokens to the sender and inspect message payloads."
+  },
+  {
+    "name": "Firebase Performance",
+    "packages": [
+      "com.google.firebase:firebase-perf",
+      "firebase_performance",
+      "@react-native-firebase/perf"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "Diagnostics"
+    ],
+    "verify": "Inspect automatic HTTP traces and performance collection toggles."
+  },
+  {
+    "name": "Cloud Firestore",
+    "packages": [
+      "com.google.firebase:firebase-firestore",
+      "cloud_firestore",
+      "@react-native-firebase/firestore"
+    ],
+    "dataTypes": [
+      "User IDs",
+      "Other user-generated content"
+    ],
+    "verify": "Inspect actual document fields, paths and access scope."
+  },
+  {
+    "name": "Firebase Storage",
+    "packages": [
+      "com.google.firebase:firebase-storage",
+      "firebase_storage",
+      "@react-native-firebase/storage"
+    ],
+    "dataTypes": [
+      "Photos",
+      "Videos",
+      "Files and docs"
+    ],
+    "verify": "Inspect uploaded MIME types and object metadata."
+  },
+  {
+    "name": "Firebase Remote Config",
+    "packages": [
+      "com.google.firebase:firebase-config",
+      "firebase_remote_config",
+      "@react-native-firebase/remote-config"
+    ],
+    "dataTypes": [
+      "Device or other IDs"
+    ],
+    "verify": "Check fetch and targeting attributes."
+  },
+  {
+    "name": "Firebase Installations",
+    "packages": [
+      "com.google.firebase:firebase-installations",
+      "firebase_app_installations",
+      "@react-native-firebase/installations"
+    ],
+    "dataTypes": [
+      "Device or other IDs"
+    ],
+    "verify": "Check installation ID creation and registration."
+  },
+  {
+    "name": "Google Mobile Ads",
+    "packages": [
+      "com.google.android.gms:play-services-ads",
+      "google_mobile_ads",
+      "react-native-google-mobile-ads"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "Approximate location",
+      "App interactions",
+      "Diagnostics"
+    ],
+    "verify": "Review ad requests, mediation adapters, bidding and consent per region."
+  },
+  {
+    "name": "Google UMP",
+    "packages": [
+      "com.google.android.ump:user-messaging-platform"
+    ],
+    "dataTypes": [
+      "Device or other IDs"
+    ],
+    "verify": "Inspect consent requests and certified CMP configuration."
+  },
+  {
+    "name": "RevenueCat",
+    "packages": [
+      "com.revenuecat.purchases:purchases",
+      "purchases_flutter",
+      "react-native-purchases"
+    ],
+    "dataTypes": [
+      "Purchase history",
+      "User IDs"
+    ],
+    "verify": "Trace customer IDs, receipt validation and subscriber attributes."
+  },
+  {
+    "name": "Stripe",
+    "packages": [
+      "com.stripe:stripe-android",
+      "flutter_stripe",
+      "@stripe/stripe-react-native"
+    ],
+    "dataTypes": [
+      "User payment info",
+      "Purchase history",
+      "Email address"
+    ],
+    "verify": "Determine which payment fields the app can access and whether the payments exception applies."
+  },
+  {
+    "name": "OneSignal",
+    "packages": [
+      "com.onesignal:OneSignal",
+      "onesignal_flutter",
+      "react-native-onesignal"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "User IDs",
+      "App interactions"
+    ],
+    "verify": "Inspect push subscriptions, identity and notification tracking."
+  },
+  {
+    "name": "Sentry",
+    "packages": [
+      "io.sentry:sentry-android",
+      "sentry_flutter",
+      "@sentry/react-native"
+    ],
+    "dataTypes": [
+      "Crash logs",
+      "Diagnostics",
+      "User IDs"
+    ],
+    "verify": "Review PII options, breadcrumbs, user scope and replay."
+  },
+  {
+    "name": "Mixpanel",
+    "packages": [
+      "com.mixpanel.android:mixpanel-android",
+      "mixpanel_flutter",
+      "mixpanel-react-native"
+    ],
+    "dataTypes": [
+      "App interactions",
+      "User IDs",
+      "Device or other IDs"
+    ],
+    "verify": "Inspect identify, track, properties and IP-derived geolocation."
+  },
+  {
+    "name": "Amplitude",
+    "packages": [
+      "com.amplitude:analytics-android",
+      "amplitude_flutter",
+      "@amplitude/analytics-react-native"
+    ],
+    "dataTypes": [
+      "App interactions",
+      "Device or other IDs",
+      "User IDs"
+    ],
+    "verify": "Check tracking options, sessions and identification calls."
+  },
+  {
+    "name": "Facebook SDK",
+    "packages": [
+      "com.facebook.android:facebook-android-sdk",
+      "com.facebook.android:facebook-core",
+      "flutter_facebook_app_events",
+      "facebook_app_events",
+      "react-native-fbsdk-next"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "App interactions",
+      "User IDs"
+    ],
+    "verify": "Review auto app events, login scopes and advertiser tracking."
+  },
+  {
+    "name": "Mapbox",
+    "packages": [
+      "com.mapbox.maps:android",
+      "mapbox_maps_flutter",
+      "@rnmapbox/maps"
+    ],
+    "dataTypes": [
+      "Precise location",
+      "Device or other IDs"
+    ],
+    "verify": "Check user location, telemetry settings and offline behavior."
+  },
+  {
+    "name": "Google Maps",
+    "packages": [
+      "com.google.android.gms:play-services-maps",
+      "google_maps_flutter",
+      "react-native-maps"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "Diagnostics",
+      "Precise location"
+    ],
+    "verify": "Confirm Android provider, location layer and mapping requests."
+  },
+  {
+    "name": "Supabase",
+    "packages": [
+      "io.github.jan-tennert.supabase:auth-kt",
+      "supabase_flutter",
+      "@supabase/supabase-js"
+    ],
+    "dataTypes": [
+      "User IDs",
+      "Email address"
+    ],
+    "verify": "Inspect auth providers, database writes and storage separately."
+  },
+  {
+    "name": "Clerk",
+    "packages": [
+      "com.clerk:clerk-android",
+      "clerk_flutter",
+      "@clerk/clerk-expo",
+      "@clerk/expo"
+    ],
+    "dataTypes": [
+      "User IDs",
+      "Email address"
+    ],
+    "verify": "Trace session creation and profile attributes."
+  },
+  {
+    "name": "Auth0",
+    "packages": [
+      "com.auth0.android:auth0",
+      "auth0_flutter",
+      "react-native-auth0"
+    ],
+    "dataTypes": [
+      "User IDs",
+      "Email address"
+    ],
+    "verify": "Inspect identity scopes, account linking and provider logs."
+  },
+  {
+    "name": "Google Play Billing",
+    "packages": [
+      "com.android.billingclient:billing",
+      "com.android.billingclient:billing-ktx",
+      "in_app_purchase",
+      "react-native-iap",
+      "expo-iap"
+    ],
+    "dataTypes": [
+      "Purchase history",
+      "User IDs"
+    ],
+    "verify": "Trace purchase tokens, account obfuscation and backend validation."
+  },
+  {
+    "name": "AppsFlyer",
+    "packages": [
+      "com.appsflyer:af-android-sdk",
+      "appsflyer_sdk",
+      "react-native-appsflyer"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "App interactions",
+      "Purchase history"
+    ],
+    "verify": "Inspect attribution identifiers and conversion events."
+  },
+  {
+    "name": "Adjust",
+    "packages": [
+      "com.adjust.sdk:adjust-android",
+      "adjust_sdk",
+      "react-native-adjust"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "App interactions",
+      "Purchase history"
+    ],
+    "verify": "Inspect attribution, revenue and partner forwarding."
+  },
+  {
+    "name": "Segment",
+    "packages": [
+      "com.segment.analytics.android:analytics",
+      "analytics_flutter",
+      "@segment/analytics-react-native"
+    ],
+    "dataTypes": [
+      "User IDs",
+      "App interactions",
+      "Device or other IDs"
+    ],
+    "verify": "Inventory enabled destinations and identify/track calls."
+  },
+  {
+    "name": "Braze",
+    "packages": [
+      "com.braze:android-sdk-ui",
+      "braze_plugin",
+      "@braze/react-native-sdk"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "Email address",
+      "App interactions"
+    ],
+    "verify": "Inspect user profiles, messaging and event tracking."
+  },
+  {
+    "name": "Branch",
+    "packages": [
+      "io.branch.sdk.android:library",
+      "flutter_branch_sdk",
+      "react-native-branch"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "App interactions"
+    ],
+    "verify": "Inspect attribution links and identity association."
+  },
+  {
+    "name": "PostHog",
+    "packages": [
+      "com.posthog:posthog-android",
+      "posthog_flutter",
+      "posthog-react-native"
+    ],
+    "dataTypes": [
+      "App interactions",
+      "User IDs",
+      "Device or other IDs"
+    ],
+    "verify": "Check autocapture, session replay and identity calls."
+  },
+  {
+    "name": "Bugsnag",
+    "packages": [
+      "com.bugsnag:bugsnag-android",
+      "bugsnag_flutter",
+      "@bugsnag/react-native"
+    ],
+    "dataTypes": [
+      "Crash logs",
+      "Diagnostics",
+      "User IDs"
+    ],
+    "verify": "Check crash metadata and user fields."
+  },
+  {
+    "name": "Datadog",
+    "packages": [
+      "com.datadoghq:dd-sdk-android-rum",
+      "datadog_flutter_plugin",
+      "@datadog/mobile-react-native"
+    ],
+    "dataTypes": [
+      "Diagnostics",
+      "Crash logs",
+      "App interactions"
+    ],
+    "verify": "Review RUM sessions, error payloads and resource tracking."
+  },
+  {
+    "name": "Intercom",
+    "packages": [
+      "io.intercom.android:intercom-sdk",
+      "intercom_flutter",
+      "@intercom/intercom-react-native"
+    ],
+    "dataTypes": [
+      "Email address",
+      "User IDs",
+      "Other in-app messages"
+    ],
+    "verify": "Inspect conversation bodies, attachments and user registration."
+  },
+  {
+    "name": "Airship",
+    "packages": [
+      "com.urbanairship.android:urbanairship-fcm",
+      "airship_flutter",
+      "@ua/react-native-airship"
+    ],
+    "dataTypes": [
+      "Device or other IDs",
+      "App interactions",
+      "User IDs"
+    ],
+    "verify": "Review channel identifiers, audience attributes and push analytics."
+  }
+]

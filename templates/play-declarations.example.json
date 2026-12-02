@@ -1,0 +1,73 @@
+{
+  "exampleOnly": true,
+  "scope": {
+    "package": "org.example.fieldnotes",
+    "versionCode": 42,
+    "formFactor": "mobile",
+    "release": "production",
+    "markets": [
+      "AU"
+    ],
+    "accountType": "personal",
+    "createdAfter2023_11_13": true
+  },
+  "privacyPolicyUrl": "https://example.org/fieldnotes/privacy",
+  "deletionUrl": "https://example.org/fieldnotes/delete",
+  "dataSafety": {
+    "collectsOrShares": true,
+    "encryptedInTransit": true,
+    "accountCreation": [
+      "Username and password"
+    ],
+    "data": [
+      {
+        "type": "Email address",
+        "collected": true,
+        "shared": false,
+        "ephemeral": false,
+        "required": true,
+        "purposes": [
+          "Account management"
+        ],
+        "evidence": "Example scenario: email sent to the first-party sign-in endpoint."
+      },
+      {
+        "type": "Crash logs",
+        "collected": true,
+        "shared": false,
+        "ephemeral": false,
+        "required": false,
+        "purposes": [
+          "Analytics"
+        ],
+        "evidence": "Example scenario: user opts in to crash reporting under a service-provider agreement."
+      }
+    ]
+  },
+  "appContent": {
+    "createsAccountsInApp": true,
+    "containsAds": false,
+    "hasRestrictedAccess": true,
+    "targetAgeGroups": [
+      "18 and over"
+    ],
+    "hasUGC": false,
+    "hasDigitalGoods": false,
+    "hasHealthFeatures": false,
+    "hasFinancialFeatures": false,
+    "usesVpnService": false,
+    "isGovernmentApp": false
+  },
+  "appAccess": {
+    "roles": [
+      "Member"
+    ],
+    "credentialsLocation": "Play Console App access, private entry",
+    "reviewRoute": "Sign in → Notes → New note → Save"
+  },
+  "closedTest": {
+    "eligibleToApply": null,
+    "continuousTesterCount": null,
+    "verifiedAt": null
+  }
+}

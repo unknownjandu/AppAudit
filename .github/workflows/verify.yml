@@ -1,0 +1,45 @@
+name: Verify preflight
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  scanner:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - run: python -m pip install pytest
+      - run: python -m pytest tests/test_scan_project.py
+
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install from source into an application and run the installed scanner
+        run: |
+          app="$(mktemp -d)"
+          cp -R tests/fixtures/native/. "$app/"
+          cd "$app"
+          git init -q
+          npx --yes skills add "$GITHUB_WORKSPACE" --skill google-play-preflight-skills -a codex --yes
+          skill=".agents/skills/google-play-preflight-skills"
+          test -s "$skill/SKILL.md"
+          test -s "$skill/templates/reviewer-notes-template.md"
+          python3 "$skill/scripts/scan_project.py" . > "$RUNNER_TEMP/preflight.json"
+          python3 - "$RUNNER_TEMP/preflight.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          report = json.loads(Path(sys.argv[1]).read_text())
+          assert report["build"]["targetSdk"] == 35
+          assert any(f["rule"] == "BUILD-01" and f["severity"] == "BLOCKER" for f in report["findings"])
+          PY

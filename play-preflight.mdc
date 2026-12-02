@@ -1,0 +1,6 @@
+---
+description: Audit an Android, Flutter, React Native or Expo app for Google Play submission and draft its Play Console forms.
+alwaysApply: false
+---
+
+For a Google Play preflight request, read `.cursor/rules/google-play-preflight-skills/SKILL.md` and follow its workflow. Resolve scanner and reference paths relative to that skill directory; scan the application checkout.

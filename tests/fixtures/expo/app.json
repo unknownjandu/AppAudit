@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Travel log",
+    "version": "2.1.0",
+    "android": {
+      "package": "org.example.travel",
+      "versionCode": 21,
+      "permissions": [
+        "CAMERA",
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ],
+      "blockedPermissions": [
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "minSdkVersion": 24
+          }
+        }
+      ]
+    ]
+  }
+}
